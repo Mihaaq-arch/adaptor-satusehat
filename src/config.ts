@@ -1,4 +1,4 @@
-// Config per RS — satu-satunya bagian yang diganti di RS lain.
+// Config per RS - satu-satunya bagian yang diganti di RS lain.
 // Kredensial TIDAK di sini; dibaca dari environment (.env pemakai).
 export const config = {
   kolom: { nik: "no_ktp", nama: "nm_pasien", lahir: "tgl_lahir", jk: "jns_kelamin" },

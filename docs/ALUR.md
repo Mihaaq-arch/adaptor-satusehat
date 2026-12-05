@@ -1,7 +1,7 @@
 # Format Dokumentasi Alur (per resource)
 
 Ekstraksi bersih berjalan lewat dokumentasi ini: agent/manusia membaca
-implementasi lama, menuliskan PERILAKUNYA di sini — tanpa potongan kode asli.
+implementasi lama, menuliskan PERILAKUNYA di sini - tanpa potongan kode asli.
 Kode adaptor lalu ditulis mandiri dari dokumen ini.
 
 Untuk setiap resource FHIR, isi:
@@ -25,6 +25,6 @@ Untuk setiap resource FHIR, isi:
 ## Uji side-by-side
 
 Input sama diberikan ke implementasi lama dan adaptor baru; yang dibandingkan
-adalah OUTPUT FHIR dan catatan responsnya — bukan teks kodenya. Selisih
+adalah OUTPUT FHIR dan catatan responsnya - bukan teks kodenya. Selisih
 dikembalikan sebagai pertanyaan aturan ke dokumentasi ini, lalu dokumen
 diperbarui dan kode mandiri mengikuti.

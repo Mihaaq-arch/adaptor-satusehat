@@ -3,7 +3,7 @@ export interface SumberData {
   ambilPasien(): Promise<Record<string, string>[]>;
 }
 
-// Sumber dummy untuk uji coba — data karangan, bukan data pasien.
+// Sumber dummy untuk uji coba - data karangan, bukan data pasien.
 export const sumberDummy: SumberData = {
   async ambilPasien() {
     return [
